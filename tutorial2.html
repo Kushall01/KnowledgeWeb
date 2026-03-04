@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building Your First React App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="tutorial-wrapper">
+        <button id="backBtn" class="nav-button">
+            <span class="arrow">←</span> Back to Tutorials
+        </button>
+
+        <header class="header">
+            <div class="meta-row">
+                <div class="badges">
+                    <span class="badge react">React</span>
+                    <span class="badge beginner">Beginner</span>
+                </div>
+                <div class="time-stamp">🕒 45 mins</div>
+            </div>
+            <h1 class="title">Building Your First React App</h1>
+            <p class="subtitle">Learn how to create a simple React application from scratch with modern best practices.</p>
+        </header>
+
+        <div class="progress-container">
+            <div class="progress-labels">
+                <span>Progress</span>
+                <span id="progress-text">0 / 3 steps</span>
+            </div>
+            <div class="bar-bg">
+                <div id="progress-fill" class="bar-fill"></div>
+            </div>
+        </div>
+
+        <div class="steps-list">
+            <div class="step-card" id="step-1">
+                <div class="step-header">
+                    <div class="check-circle" onclick="toggleStep(1)"></div>
+                    <h2>Step 1: Setup Your Environment</h2>
+                </div>
+                <div class="step-content">
+                    <p>First, make sure you have Node.js installed on your computer.</p>
+                    <div class="code-block">
+                        <pre>npx create-react-app my-first-app</pre>
+                    </div>
+                </div>
+            </div>
+            <div class="step-card" data-step="2">
+            <div class="step-header">
+                <button class="check-circle" onclick="toggleStep(2)"></button>
+                <h2>Step 2: Placing Items</h2>
+            </div>
+            <div class="step-body">
+                <p>Control where items appear in the grid using grid-column and grid-row.</p>
+                <div class="code-block">
+                    <code>.item1 {<br>&nbsp;&nbsp;grid-column:1/3;<br>&nbsp;&nbsp;grid-row: 1;<br>}</code>
+                    <code>.item2 {<br>&nbsp;&nbsp;grid-column:3;<br>&nbsp;&nbsp;grid-row: 1/3;<br>}</code>
+                </div>
+            </div>
+        </div>
+
+        <div class="step-card" data-step="3">
+            <div class="step-header">
+                <button class="check-circle" onclick="toggleStep(3)"></button>
+                <h2>Step 3: Responsive Grids</h2>
+            </div>
+            <div class="step-body">
+                <p>Make your grid responsive by using relative units and media queries.</p>
+                <div class="code-block">
+                    <code>.container {<br>&nbsp;&nbsp;display: grid;<br>&nbsp;&nbsp;grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));<br>}</code>
+                </div>
+            </div>
+        </div>
+                </div>
+            </div>
+        </div>
+
+            </div>
+
+        <div id="finish-banner" class="banner hidden">
+            <div class="banner-inner">
+                <span>🎉</span>
+                <h3>Tutorial Complete!</h3>
+                <p>Great job completing this tutorial. Keep learning!</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="tutorial.js"></script>
+</body>
+</html>

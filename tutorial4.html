@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building Your First React App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <button id="backBtn" class="back-btn">
+            <span>←</span> Back to Tutorials
+        </button>
+
+        <header class="tuto-header">
+            <div class="meta-row">
+                <div class="badge-row">
+                    <span class="badge react">React</span>
+                    <span class="badge level">Beginner</span>
+                </div>
+                <div class="time">🕒 45 mins</div>
+            </div>
+            <h1>Building Your First React App</h1>
+            <p class="desc">Learn how to create a simple React application from scratch with modern best practices.</p>
+        </header>
+
+        <div class="progress-section">
+            <div class="progress-header">
+                <span>Progress</span>
+                <span id="step-counter">0 / 3 steps</span>
+            </div>
+            <div class="progress-track">
+                <div id="progress-fill" class="progress-fill"></div>
+            </div>
+        </div>
+
+        <div class="steps-list">
+            <div class="step-card" id="step-1">
+                <div class="step-top">
+                    <div class="check-box" onclick="toggleStep(1)"></div>
+                    <h2>Step 1: Setup Your Environment</h2>
+                </div>
+                <div class="step-body">
+                    <p>Install Node.js and create your app using the terminal.</p>
+                    <div class="code-box">
+                        <pre>npx create-react-app my-app</pre>
+                    </div>
+                </div>
+            </div>
+
+            <div class="step-card" id="step-2">
+                <div class="step-top">
+                    <div class="check-box" onclick="toggleStep(2)"></div>
+                    <h2>Step 2: Understanding Components</h2>
+                </div>
+                <div class="step-body">
+                    <p>Components are the building blocks of any React application.</p>
+                </div>
+            </div>
+
+            <div class="step-card" id="step-3">
+                <div class="step-top">
+                    <div class="check-box" onclick="toggleStep(3)"></div>
+                    <h2>Step 3: Adding State</h2>
+                </div>
+                <div class="step-body">
+                    <p>Manage dynamic data using the useState hook.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="completion-banner" class="banner hidden">
+            <div class="banner-content">
+                <span class="party-emoji">🎉</span>
+                <h3>Tutorial Complete!</h3>
+                <p>Great job completing this tutorial. Keep learning!</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="tutorial.js"></script>
+</body>
+</html>

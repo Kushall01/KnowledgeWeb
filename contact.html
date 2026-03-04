@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - KnowledgeWeb</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="cards.css">
+    <link rel="stylesheet" href="forms.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+</head>
+<body>
+    <div class="contact-container">
+        
+      <nav>
+    <div class="nav-container">
+    <div class="nav-logo">
+    <img src="assets\logo.png" alt="logo">
+        </div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Articles</a></li>
+            <li><a href="#">Tutorials</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+ <div class="page-header">
+    <h1>Get in Touch</h1>
+    <p>Have questions or feedback? We'd love to hear from you!</p>
+  </div>
+
+  <div class="layout">
+    <!-- Left: Info Cards -->
+    <div class="info-column">
+      <div class="info-card">
+        <div class="icon-wrap blue">✉️</div>
+        <h3>Email Us</h3>
+        <p>support@knowledgewave.com</p>
+      </div>
+      <div class="info-card">
+        <div class="icon-wrap teal">📞</div>
+        <h3>Call Us</h3>
+        <p>+977 9765572345</p>
+      </div>
+      <div class="info-card">
+        <div class="icon-wrap orange">📍</div>
+        <h3>Visit Us</h3>
+        <p>1 Techspire Street <br/>New Baneshower, Kathmandu</p>
+      </div>
+    </div>
+
+    <!-- Right: Form -->
+    <div class="form-card">
+      <h2>Send Us a Message</h2>
+      <p class="sub">Fill out the form below and we'll respond as soon as possible</p>
+
+      <div class="form-row">
+        <div class="field">
+          <label>Name <span>*</span></label>
+          <input type="text" id="name" placeholder="Your name"/>
+        </div>
+        <div class="field">
+          <label>Email <span>*</span></label>
+          <input type="email" id="email" placeholder="your.email@example.com"/>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Subject</label>
+        <input type="text" id="subject" placeholder="What is this about?"/>
+      </div>
+
+      <div class="field">
+        <label>Message <span>*</span></label>
+        <textarea id="message" placeholder="Tell us how we can help..."></textarea>
+      </div>
+
+      <button class="btn-send" onclick="handleSubmit()">Send Message</button>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq-section">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <h4>How quickly will I receive a response?</h4>
+      <p>We typically respond to all inquiries within 24–48 hours during business days.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Can I suggest new content topics?</h4>
+      <p>Absolutely! We welcome suggestions for articles, tutorials, and quizzes. Use the form above to share your ideas.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Do you offer corporate training?</h4>
+      <p>Yes, we offer customized learning solutions for organizations. Contact us to discuss your needs.</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">✅ Message sent successfully!</div>
+  <!-- Footer Section -->
+       <div class="footer">
+  <div class="footer-container">
+      
+      <div class="footer-col">
+          <div class="footerNav-logo">
+              <img src="assets\logo.png" alt="logo">
+          </div>
+          <p class="footer-para">
+              Empowering learners worldwide with quality educational content and interactive learning experiences.
+          </p>
+      </div>
+
+      <div class="footer-col">
+          <h3 class="text-office">Quick Links</h3>
+          <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Articles</a></li>
+              <li><a href="#">Tutorials</a></li>
+              <li><a href="#">Interactive learning</a></li>
+          </ul>
+      </div>
+
+      <div class="footer-col">
+          <h3>Resources</h3>
+          <ul>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+          </ul>
+      </div>
+
+      <div class="footer-col">
+          <h3>Connect With Us</h3>
+          <div class="socialIcons">
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-github"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
+      </div>
+
+  </div>
+
+  <!--  Copyright like -->
+  <div class="footer-bottom">
+      <p class="footer-bottom-text">
+          &copy; 2025 KnowledgeWeb. All rights reserved. Design By
+          <span class="designer">Kushal</span>
+      </p>
+  </div>
+</div>
+    </div>
+    <script src="Contact.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Layout Mastery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="tutorial-container">
+        <button id="backBtn" class="btn-back">
+            <span>←</span> Back to Tutorials
+        </button>
+
+        <header class="tuto-header">
+            <div class="meta-row">
+                <div class="badge-group">
+                    <span class="badge badge-css">CSS</span>
+                    <span class="badge badge-adv">Advanced</span>
+                </div>
+                <div class="time-info">🕒 60 mins</div>
+            </div>
+            <h1 class="tuto-title">CSS Grid Layout Mastery</h1>
+            <p class="tuto-desc">Master the most powerful layout system available in CSS to create complex, responsive designs.</p>
+        </header>
+
+        <div class="progress-section">
+            <div class="progress-labels">
+                <span>Progress</span>
+                <span id="progress-status">0 / 3 steps</span>
+            </div>
+            <div class="progress-track">
+                <div id="progress-fill" class="progress-fill"></div>
+            </div>
+        </div>
+
+        <div class="steps-wrapper">
+            <div class="step-card" id="step-1">
+                <div class="step-top">
+                    <div class="circle-check" onclick="toggleStep(1)"></div>
+                    <h2>Step 1: Grid Container Basics</h2>
+                </div>
+                <div class="step-body">
+                    <p>Start by defining a grid container and setting up your basic columns and rows.</p>
+                    <div class="code-display">
+                        <pre>.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}</pre>
+                    </div>
+                </div>
+            </div>
+
+            <div class="step-card" id="step-2">
+                <div class="step-top">
+                    <div class="circle-check" onclick="toggleStep(2)"></div>
+                    <h2>Step 2: Grid Template Areas</h2>
+                </div>
+                <div class="step-body">
+                    <p>Use named grid areas to create semantic and easy-to-manage layouts.</p>
+                    <div class="code-display">
+                        <pre>.container {
+  grid-template-areas: 
+    "header header header"
+    "sidebar main main"
+    "footer footer footer";
+}</pre>
+                    </div>
+                </div>
+            </div>
+
+            <div class="step-card" id="step-3">
+                <div class="step-top">
+                    <div class="circle-check" onclick="toggleStep(3)"></div>
+                    <h2>Step 3: Responsive Grids with minmax()</h2>
+                </div>
+                <div class="step-body">
+                    <p>Make your grid responsive without media queries using auto-fit and minmax.</p>
+                    <div class="code-display">
+                        <pre>.grid {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}</pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="success-banner" class="banner-success hidden">
+            <div class="banner-content">
+                <span class="icon">✨</span>
+                <h3>Tutorial Complete!</h3>
+                <p>You've mastered CSS Grid basics. Ready for the next challenge?</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="tutorial.js"></script>
+</body>
+</html>

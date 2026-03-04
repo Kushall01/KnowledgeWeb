@@ -1,0 +1,624 @@
+@keyframes moving {
+    0%{
+        left: -20px;
+    }
+    100%{
+        left: 100%;
+    }
+}
+
+/* Responsive Design- Home Page */
+@media (max-width: 1024px) {
+
+    .h1-body {
+        font-size: 3.5rem;
+        padding: 2rem;
+    }
+
+    .hero-section {
+        padding: 4rem 2rem;
+        margin: 1.5rem;
+    }
+
+    .buttons-container {
+        gap: 1.2rem;
+    }
+
+    .explore-btn,
+    .learning-btn {
+        padding: 0.9rem 1.6rem;
+        font-size: 1.05rem;
+    }
+
+    .container {
+        flex-wrap: wrap;
+        gap: 2rem;
+    }
+
+    .footer-col {
+        width: 45%;
+    }
+}
+@media (max-width: 768px) {
+
+    body {
+        padding-top: 64px;
+    }
+
+    nav {
+        height: 64px;
+    }
+
+    .nav-container {
+        padding: 0 16px;
+    }
+
+    .nav-links {
+        gap: 1.3rem;
+    }
+
+    .h1-body {
+        font-size: 2.7rem;
+        padding: 1.5rem;
+    }
+
+    .hero-section {
+        padding: 3rem 1.5rem;
+    }
+
+    .p-h1 {
+        font-size: 1.4rem;
+        padding: 0 1rem 1.5rem 1rem;
+    }
+
+    .buttons-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .explore-btn,
+    .learning-btn {
+        width: 70%;
+        text-align: center;
+    }
+
+    .container {
+        flex-direction: column;
+        padding: 40px 8%;
+        text-align: center;
+    }
+
+    .footer-col {
+        width: 100%;
+    }
+
+    .footer-para {
+        max-width: 100%;
+    }
+}
+@media (max-width: 480px) {
+
+    .h1-body {
+        font-size: 2rem;
+        padding: 1.2rem;
+    }
+
+    .hero-section {
+        padding: 2.5rem 1rem;
+        margin: 1rem;
+    }
+
+    .p-h1 {
+        font-size: 1.1rem;
+        margin-top: 0;
+    }
+
+    .explore-btn,
+    .learning-btn {
+        width: 90%;
+        font-size: 1rem;
+        padding: 0.8rem 1.2rem;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-logo img {
+        height: 30px;
+    }
+
+    .footer {
+        border-top-left-radius: 60px;
+    }
+
+    .socialIcons {
+        flex-wrap: wrap;
+    }
+
+    .socialIcons a {
+        padding: 8px;
+    }
+
+    .footer-bottom-text {
+        font-size: 12px;
+        padding: 0 1rem;
+    }
+}
+
+/* Responsive Design for About Section*/
+@media (max-width: 1024px) {
+    .big-Card {
+        padding: 2.5rem;
+        margin: 2.5rem auto;
+    }
+
+    .big-card-h1 {
+        font-size: 2.2rem;
+    }
+
+    .values-grid {
+        gap: 2rem;
+    }
+
+    .value-title {
+        font-size: 1.3rem;
+    }
+
+    .value-description {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .big-Card {
+        padding: 2rem;
+        margin: 2rem auto;
+        border-radius: 15px;
+    }
+
+    .big-card-header {
+        gap: 0.8rem;
+        margin-bottom: 2rem;
+    }
+
+    .big-card-h1 {
+        font-size: 1.8rem;
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .value-card {
+        align-items: flex-start;
+    }
+
+    .value-title {
+        font-size: 1.1rem;
+        margin-bottom: 0.6rem;
+    }
+
+    .value-description {
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .big-Card {
+        padding: 1.5rem;
+        margin: 1.5rem auto;
+        border-radius: 12px;
+    }
+
+    .big-card-header {
+        gap: 0.6rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .big-card-h1 {
+        font-size: 1.5rem;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+        gap: 1.2rem;
+    }
+
+    .value-title {
+        font-size: 1rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .value-description {
+        font-size: 0.8rem;
+    }
+}
+@media (max-width: 1024px) {
+    .about-container-wrapper {
+        gap: 2.5rem;
+        margin: 2.5rem auto;
+        padding: 0 1.5rem;
+    }
+
+    .about-section-h1 {
+        font-size: 3rem;
+    }
+
+    .Container-1 {
+        max-width: 420px;
+    }
+
+    .mission-container {
+        padding: 1.2rem;
+    }
+
+    .mission-container .mission-h1 {
+        font-size: 1.8rem;
+    }
+
+    .mission-container .mission-p {
+        font-size: 0.95rem;
+    }
+    .card1, .card2, .card3 {
+        width: 300px;
+    }
+
+}
+
+@media (max-width: 768px) {
+    .about-container-wrapper {
+        flex-direction: column;
+        gap: 2rem;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        align-items: center;
+    }
+
+    .about-section {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .about-section-h1 {
+        font-size: 2.5rem;
+        text-align: center;
+    }
+
+    .about-section-p {
+        font-size: 1.05rem;
+        text-align: center;
+    }
+
+    .smallbtn {
+        align-self: center;
+    }
+
+    .Container-1 {
+        max-width: 100%;
+        padding: 3rem 2rem 2.5rem 2rem;
+    }
+
+    .container-h2 {
+        font-size: 1.6rem;
+    }
+
+    .icon {
+        width: 60px;
+        height: 60px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-container-wrapper {
+        gap: 1.5rem;
+        margin: 1.5rem auto;
+        padding: 0 1rem;
+    }
+
+    .about-section {
+        text-align: center;
+    }
+
+    .about-section-h1 {
+        font-size: 2rem;
+    }
+
+    .about-section-p {
+        font-size: 1rem;
+    }
+
+    .Container-1 {
+        padding: 2.5rem 1.5rem 2rem 1.5rem;
+        max-width: 100%;
+    }
+
+    .container-h2 {
+        font-size: 1.3rem;
+        margin-top: 1rem;
+    }
+
+    .container-p {
+        font-size: 0.9rem;
+    }
+
+    .icon {
+        width: 50px;
+        height: 50px;
+    }
+}
+/* Responsive Design for Join Community */
+@media (max-width: 1024px) {
+    .join-community-section {
+        padding: 3rem 1.5rem;
+    }
+
+    .join-community-container {
+        padding: 3rem 2rem;
+    }
+
+    .join-community-h1 {
+        font-size: 2.4rem;
+        margin-bottom: 1.3rem;
+    }
+
+    .join-community-p {
+        font-size: 1rem;
+    }
+
+    .join-community-cta {
+        font-size: 1rem;
+        margin-bottom: 1.8rem;
+    }
+
+    .join-community-btn {
+        padding: 0.9rem 2.2rem;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .join-community-section {
+        padding: 2.5rem 1rem;
+    }
+
+    .join-community-container {
+        padding: 2.5rem 1.5rem;
+        border-radius: 15px;
+    }
+
+    .join-community-h1 {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+
+    .join-community-p {
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin-bottom: 1rem;
+    }
+
+    .join-community-cta {
+        font-size: 0.95rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .join-community-btn {
+        padding: 0.8rem 2rem;
+        font-size: 1rem;
+        border-radius: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .join-community-section {
+        padding: 2rem 0.8rem;
+    }
+
+    .join-community-container {
+        padding: 2rem 1.2rem;
+        border-radius: 12px;
+    }
+
+    .join-community-h1 {
+        font-size: 1.6rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .join-community-p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+        margin-bottom: 0.8rem;
+    }
+
+    .join-community-cta {
+        font-size: 0.9rem;
+        margin-bottom: 1.2rem;
+    }
+
+    .join-community-btn {
+        padding: 0.7rem 1.8rem;
+        font-size: 0.95rem;
+        border-radius: 8px;
+    }
+}
+
+/* Responsive Design for Article   */
+@media (max-width: 480px) {
+
+    .article-content {
+        padding: 0 0.8rem;
+    }
+
+    .article-h1 {
+        font-size: 1.6rem;
+        padding: 1rem;
+    }
+
+    .article-p {
+        font-size: 1rem;
+        padding: 0 1rem 1.5rem 1rem;
+    }
+
+    .search-bar {
+        height: 2.2rem;
+        max-width: 95%;
+    }
+
+    .search-helper {
+        font-size: 0.75rem;
+        max-width: 95%;
+        text-align: center;
+    }
+
+    .Article-buttons {
+        flex-wrap: wrap;
+        gap: 0.6rem;
+    }
+
+    .Article-btn,
+    .Article-btn1 {
+        font-size: 0.85rem;
+        padding: 0.4rem 0.6rem;
+    }
+
+    .article-card {
+        min-width: 100%;
+        max-width: 100%;
+        margin: 0.8rem 0;
+        padding: 1.5rem 1rem;
+    }
+
+    .article-cards {
+        padding: 1rem;
+        gap: 1rem;
+    }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+
+    .article-h1 {
+        font-size: 2rem;
+    }
+
+    .article-p {
+        font-size: 1.2rem;
+    }
+
+    .search-bar {
+        max-width: 90%;
+    }
+
+    .article-card {
+        min-width: 80%;
+        max-width: 90%;
+        margin: 1rem auto;
+    }
+
+    .article-cards {
+        padding: 1.5rem;
+        gap: 1.5rem;
+    }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .article-h1 {
+        font-size: 2.2rem;
+    }
+
+    .article-p {
+        font-size: 1.3rem;
+    }
+
+    .article-card {
+        min-width: 45%;
+        max-width: 48%;
+    }
+
+    .article-cards {
+        justify-content: center;
+    }
+}
+
+/* Responsive Design for Tutorials  */
+@media (max-width: 992px) {
+
+    .tutorial-content {
+        padding: 0 1.5rem;
+    }
+
+    .tutorial-h1 {
+        font-size: 2rem;
+        padding: 1rem;
+    }
+
+    .tutorial-p {
+        font-size: 1.2rem;
+        padding: 0 1.5rem 1.5rem 1.5rem;
+    }
+
+    .tutorial-card {
+        min-width: 90%;
+        max-width: 90%;
+        padding: 1.5rem;
+    }
+
+    .search-bar {
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .tutorial-h1 {
+        font-size: 1.6rem;
+    }
+
+    .tutorial-p {
+        font-size: 1rem;
+        margin-top: -0.5rem;
+    }
+
+    .search-bar {
+        height: 2.2rem;
+        border-radius: 6px;
+    }
+
+    .search-bar input {
+        font-size: 0.9rem;
+    }
+
+    .Tutorial-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.7rem;
+    }
+
+    .Tutorial-btn,
+    .Tutorial-btn1 {
+        width: 80%;
+        text-align: center;
+    }
+
+    .tutorial-cards {
+        padding: 1rem;
+        gap: 1rem;
+    }
+
+    .tutorial-card {
+        min-width: 100%;
+        max-width: 100%;
+        margin: 1rem 0;
+        padding: 1.2rem;
+    }
+
+    .h2-tutorial {
+        font-size: 1.2rem;
+    }
+
+    .search-helper {
+        font-size: 0.75rem;
+        padding: 0 1rem;
+    }
+}
+
